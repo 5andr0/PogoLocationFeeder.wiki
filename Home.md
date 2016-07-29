@@ -58,4 +58,4 @@ NecroBot's config.json file contains the following relevant options:
 
 NOTE: GTX pathing in NecroBot does not give ample time to the sniper task. I will update this message when the logic is fixed.
 
-A reasonable default list of NecroBot config.json sniper settings may be found at: http://pastebin.com/GhEC5XzF
+A reasonable default list of NecroBot config.json sniper settings may be found at: [V1.2](http://pastebin.com/BnqvVR4g)
