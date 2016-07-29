@@ -13,8 +13,9 @@ PogoLocationFeeder (PogoLoco) is designed to interface with [NecroBot](https://g
 
 ---
 ## Server
-After building the project and running the executable for the first time, follow the on-screen instructions and fill out the config.json file. 
-Here's an example:
+After building the project and running the executable for the first time, follow the on-screen instructions and fill out the config.json file. Make sure you connect your discord account with [NecroBot](https://discord.gg/VsVrjgr) and [PokemonGo Rare Hunting](https://discord.gg/sTQBGpm) first.
+
+Here's a config example:
 ```json
 {
   "ServerChannels": [
