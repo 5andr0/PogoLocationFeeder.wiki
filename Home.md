@@ -35,9 +35,13 @@ Here's a config example:
 NecroBot's config.json file contains the following relevant options:
 ```json
   "SnipeAtPokestops": true,
+  "MinPokeballsToSnipe": 0,
   "SnipeLocationServer": "<set this to the configured server>",
   "SnipeLocationServerPort": <integer port of the configured server>,
   "UseSnipeLocationServer": true,
+  "UseTransferIVForSnipe": false,
+  "MinDelayBetweenSnipes": 5000,
+
   "PokemonToSnipe": {
     "Locations": [ 
       {  
