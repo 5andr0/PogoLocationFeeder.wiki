@@ -55,3 +55,5 @@ NecroBot's config.json file contains the following relevant options:
     ]
   }
 ```
+
+An reasonable default list of NecroBot config.json sniper settings may be found at: http://pastebin.com/D94VJN8D
