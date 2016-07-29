@@ -2,7 +2,6 @@
 ![](https://dl.dropboxusercontent.com/s/myyeb0gckikaqi7/snipr.jpg?dl=0)
 
 Brought to you by 5andr0 and Ilses
-(Discord: @Ilses#9123)
 ---
 # About
 This is a standalone server that will scrape messages containing Pokémon to snipe from a Discord channel. It will parse those messages and broadcast them to connected clients as JSON objects. 
@@ -60,3 +59,7 @@ NecroBot's config.json file contains the following relevant options:
 NOTE: GTX pathing in NecroBot does not give ample time to the sniper task. I will update this message when the logic is fixed.
 
 A reasonable default list of NecroBot config.json sniper settings may be found at: [Ilses' PokeSnipe List V1.2](http://pastebin.com/BnqvVR4g)
+
+
+###Contact
+Discord: @Ilses#9123
