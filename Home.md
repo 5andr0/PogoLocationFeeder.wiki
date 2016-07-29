@@ -14,7 +14,20 @@ PogoLocationFeeder (PogoLoco) is designed to interface with [NecroBot](https://g
 ---
 ## Server
 After building the project and running the executable for the first time, follow the on-screen instructions and fill out the config.json file. 
-
+Here's an example:
+```{
+  "ServerChannels": [
+    "snipers",
+    "high_iv_pokemon",
+    "rare_pokemon"
+  ],
+  "DiscordToken": "",
+  "Port": 16969,
+  "useToken": false,
+  "DiscordUser": "discord_mail",
+  "DiscordPassword": "discord_pwd"
+}
+```
 ---
 ## Client
 NecroBot's config.json file contains the following relevant options:
