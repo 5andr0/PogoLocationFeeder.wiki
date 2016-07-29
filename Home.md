@@ -19,7 +19,7 @@ Here's a config example:
 ```json
 {
   "ServerChannels": [
-    "snipers",
+    "sniping",
     "high_iv_pokemon",
     "rare_pokemon"
   ],
