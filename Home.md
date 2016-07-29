@@ -1,14 +1,20 @@
-##Welcome to the PogoLocationFeeder wiki!
-![](https://www.dropbox.com/s/5102puclrdupdtw/snipr.jpg?dl=0)
+#Welcome to the PogoLocationFeeder wiki!
+![](https://dl.dropboxusercontent.com/s/myyeb0gckikaqi7/snipr.jpg?dl=0)
+
 Brought to you by 5andr0 and Ilses
-
+---
 # About
-This project is a server that scrapes messages from a Discord server and sends them as json objects to connected clients. It is designed to interface with ![NecroBot](https://github.com/NecronomiconCoding/NecroBot/wiki) to automatically snipe Pokémon.
+This project is a server that scrapes messages from a Discord server and sends them as json objects to connected clients. It is designed to interface with [NecroBot](https://github.com/NecronomiconCoding/NecroBot/wiki) to automatically snipe Pokémon.
 
-## How to Configure
-# Server
+---
+# How to Configure
+
+---
+## Server
 After building the project and running the executable for the first time, follow the on-screen instructions and fill out the config.json file. 
-# Client
+
+---
+## Client
 NecroBot's config.json file contains the following relevant options:
 ```json
   "SnipeAtPokestops": true,
@@ -16,7 +22,12 @@ NecroBot's config.json file contains the following relevant options:
   "SnipeLocationServerPort": <integer port of the configured server>,
   "UseSnipeLocationServer": true,
   "PokemonToSnipe": {
-    "Locations": [<This feature checks additional locations other than those used by this bot>], 
+    "Locations": [ 
+      {  
+         "Latitude": "<This feature checks additional locations...>",  
+         "Longitude": "<...other than those used by this bot>"
+      }
+    ], 
     "Pokemon": [
       "<List of Pokémon the bot is allowed to snipe>",
       "Mewtwo"
