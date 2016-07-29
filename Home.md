@@ -4,7 +4,7 @@
 Brought to you by 5andr0 and Ilses
 ---
 # About
-This is a standalone server that will scrape messages containing pokemon to snipe from a Discord channel. It will parse those messages and broadcast them to connected clients as JSON objects. 
+This is a standalone server that will scrape messages containing Pokémon to snipe from a Discord channel. It will parse those messages and broadcast them to connected clients as JSON objects. 
 
 PogoLocationFeeder (PogoLoco) is designed to interface with [NecroBot](https://github.com/NecronomiconCoding/NecroBot/wiki) to allow it to automatically snipe Pokémon posted to our Discord #sniper channel.
 
@@ -39,7 +39,7 @@ NecroBot's config.json file contains the following relevant options:
   "SnipeLocationServer": "<set this to the configured server>",
   "SnipeLocationServerPort": <integer port of the configured server>,
   "UseSnipeLocationServer": true,
-  "UseTransferIVForSnipe": false,
+  "UseTransferIVForSnipe": <true/false. Note that this will SKIP sniping Pokémon below your transfer IV setting>,
   "MinDelayBetweenSnipes": 5000,
 
   "PokemonToSnipe": {
