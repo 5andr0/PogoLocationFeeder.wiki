@@ -30,6 +30,7 @@ Here's a config example:
   "useToken": false,
   "DiscordUser": "discord_mail",
   "DiscordPassword": "discord_pwd"
+  "usePokeSnipers": true
 }
 ```
 ---
