@@ -23,7 +23,8 @@ Here's a config example:
   "ServerChannels": [
     "sniping",
     "high_iv_pokemon",
-    "rare_pokemon"
+    "rare_pokemon",
+    "coord-bot"
   ],
   "DiscordToken": "<if you're listening with a bot, insert token here and set useToken to true; otherwise leave blank>",
   "Port": 16969,
