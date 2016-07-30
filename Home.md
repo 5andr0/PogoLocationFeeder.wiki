@@ -29,7 +29,7 @@ Here's a config example:
   "Port": 16969,
   "useToken": false,
   "DiscordUser": "discord_mail",
-  "DiscordPassword": "discord_pwd"
+  "DiscordPassword": "discord_pwd",
   "usePokeSnipers": true
 }
 ```
