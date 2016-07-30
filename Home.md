@@ -60,7 +60,7 @@ NecroBot's config.json file contains the following relevant options:
 
 NOTE: GTX pathing in NecroBot does not give ample time to the sniper task. I will update this message when the logic is fixed.
 
-A reasonable default list of NecroBot config.json sniper settings may be found at: [Ilses' PokeSnipe List V1.2](http://pastebin.com/BnqvVR4g)
+A reasonable default list of NecroBot config.json sniper settings may be found at: [Ilses' PokeSnipe List V1.3](http://pastebin.com/a8pqCiex)
 
 
 ###Contact
