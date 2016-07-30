@@ -25,9 +25,9 @@ Here's a config example:
     "high_iv_pokemon",
     "rare_pokemon"
   ],
-  "DiscordToken": "<if you're listening with a bot; otherwise this field will be filled automatically>",
+  "DiscordToken": "<if you're listening with a bot, insert token here and set useToken to true; otherwise leave blank>",
   "Port": 16969,
-  "useToken": <false, set to true if using a bot to log in>,
+  "useToken": false,
   "DiscordUser": "discord_mail",
   "DiscordPassword": "discord_pwd"
 }
