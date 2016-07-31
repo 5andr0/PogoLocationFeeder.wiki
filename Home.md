@@ -78,3 +78,5 @@ A reasonable default list of NecroBot config.json sniper settings may be found a
 
 ###Contact
 Discord: @Ilses#9123
+
+Make sure to report any [issues](https://github.com/5andr0/PogoLocationFeeder/issues) you encounter!
