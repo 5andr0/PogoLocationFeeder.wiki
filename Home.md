@@ -12,7 +12,7 @@ The wikis of both these respective projects have configurations guides that expl
 ---
 # How to Configure
 
-Building from source will always keep you up-to-date with the latest features and bugfixes. That said, the latest release may also be found on the [releases page](https://github.com/5andr0/PogoLocationFeeder/releases).
+Building from source will always keep you up-to-date with the latest features and bugfixes. That said, the latest release may also be found on the [releases page](https://github.com/5andr0/PogoLocationFeeder/releases/latest).
 
 ---
 ## Server
