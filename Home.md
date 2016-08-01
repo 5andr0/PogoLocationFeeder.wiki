@@ -1,7 +1,7 @@
 Brought to you by 5andr0 and Ilses
 
 ---
-NOTE: We are currently undergoing a massive update! Please stand by and make sure to update when the new version is available.
+NOTE Aug. 1, 2016: We are currently undergoing a massive update! Please stand by and make sure to update when the new version is available.
 ---
 ---
 ---
