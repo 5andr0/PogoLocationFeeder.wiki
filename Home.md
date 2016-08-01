@@ -27,22 +27,7 @@ After building the project and running the executable for the first time, follow
 Here's a config example:
 ```json
 {
-  "ServerChannels": [
-    "coord-bot",
-    "coords_bot",
-    "coordsbots",
-    "90_plus_iv",
-    "90plus_ivonly",
-    "100_iv",
-    "rare_spottings",
-    "high_iv_pokemon",
-    "rare_pokemon"
-  ],
-  "DiscordToken": "<if you're listening with a bot, insert token here and set useToken to true; otherwise leave blank>",
   "Port": 16969,
-  "useToken": false,
-  "DiscordUser": "discord_mail",
-  "DiscordPassword": "discord_pwd",
   "usePokeSnipers": true
 }
 ```
