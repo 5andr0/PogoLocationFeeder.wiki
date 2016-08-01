@@ -25,6 +25,7 @@ Here's a config example:
     "coordsbots",
     "90_plus_iv",
     "90plus_ivonly",
+    "100_iv",
     "rare_spottings",
     "high_iv_pokemon",
     "rare_pokemon"
