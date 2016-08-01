@@ -13,6 +13,7 @@ The wikis of both these respective projects have configurations guides that expl
 # How to Configure
 
 Building from source will always keep you up-to-date with the latest features and bugfixes. That said, the latest release may also be found on the [releases page](https://github.com/5andr0/PogoLocationFeeder/releases).
+
 ---
 ## Server
 After building the project and running the executable for the first time, follow the on-screen instructions and fill out the config.json file. Make sure you connect your discord account with [NecroBot](https://discord.gg/VsVrjgr) and [PokemonGo Rare Hunting](https://discord.gg/sTQBGpm) first.
