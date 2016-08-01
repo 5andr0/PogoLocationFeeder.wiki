@@ -1,9 +1,10 @@
+#Welcome to the PogoLocationFeeder wiki!
+![](https://dl.dropboxusercontent.com/s/myyeb0gckikaqi7/snipr.jpg?dl=0)
+
 Brought to you by 5andr0 and Ilses
 
 ---
 NOTE Aug. 1, 2016: We are currently undergoing a massive update! Please stand by and make sure to update when the new version is available.
----
----
 ---
 # About
 This is a standalone server that will scrape messages containing Pokémon to snipe from a Discord channel. It will parse those messages and broadcast them to connected clients as JSON objects. 
