@@ -19,7 +19,7 @@ PogoLocationFeeder (PogoLoco) is designed to interface with [NecroBot](https://g
 ---
 # How to Configure
 
-See our [configuration page](https://github.com/5andr0/PogoLocationFeeder/wiki/Configuration-and-Usage) for details on client and server setup.
+See our [configuration page](https://github.com/5andr0/PogoLocationFeeder/wiki/Configuration-and-Usage) for details on client and server setup. Or, if you already know what you're doing, feel free to jump right in by downloading the [latest release](https://github.com/5andr0/PogoLocationFeeder/releases/latest). 
 
 ---
 
