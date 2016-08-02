@@ -4,7 +4,9 @@
 Brought to you by 5andr0 and Ilses
 
 ---
-NOTE Aug. 2, 2016 7:53 (GMT): We will be adding the PoGoHax server's channels in the next release!
+FEED UPDATE Aug. 2, 2016 8:43 PM (GMT): We will be adding the "Pokemon Go" server's channels in the next release!
+
+FEED UPDATE Aug. 2, 2016 7:53 PM (GMT): We will be adding the "PoGoHax" server's channels in the next release!
 
 NOTE Aug. 2, 2016: Master branch should be fixed, but we've noticed the .zip and .tar.gz source included in the last release was outdated. Sorry about that! In other news, we will be updating the feed to include "Pokémon Go Sniping/Botting" channels in the next release!
 
