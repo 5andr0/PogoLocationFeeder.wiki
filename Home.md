@@ -4,6 +4,8 @@
 Brought to you by 5andr0 and Ilses
 
 ---
+NOTE Aug. 2, 2016: The next release is taking a bit longer than expected, but it should still be up soon™!
+
 NOTE Aug. 1, 2016: We will be releasing a new version shortly which adds Trackemon integration! Additionally, a GUI feed viewer is in the works -- keep your eyes peeled!
 
 NOTE Aug. 1, 2016: We have released an update that should address the Discord connection issues. Please update to the latest version!
