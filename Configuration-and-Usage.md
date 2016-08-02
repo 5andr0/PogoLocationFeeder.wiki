@@ -22,6 +22,8 @@ Here's a config example:
 
 You should only need to run a single server for all of your local bots.
 
+NOTE that the discord_channels.json file is for id -> name translation only, and cannot be modified. Please PM us if you would like a channel to be added to the feed. We will be working toward a cleaner update solution.
+
 ---
 ## Client
 
