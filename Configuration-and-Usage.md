@@ -11,7 +11,7 @@ Building from source will always keep you up-to-date with the latest features an
 
 ---
 ## Server
-After building the project and running the executable for the first time, follow the on-screen instructions and fill out the config.json file. Make sure you connect your discord account with [NecroBot](https://discord.gg/VsVrjgr) and [PokemonGo Rare Hunting](https://discord.gg/sTQBGpm) first.
+After building the project and running the executable for the first time, follow the on-screen instructions and fill out the config.json file.
 
 Here's a config example:
 ```json
@@ -24,7 +24,7 @@ Here's a config example:
 
 You should only need to run a single server for all of your local bots.
 
-NOTE that the discord_channels.json file is for **id --> name translation only**, and should not be modified. Please PM us if you would like a channel to be added to the feed. We will be working toward a cleaner update solution.
+NOTE that the discord_channels.json file is for **id --> name translation only**, and should not be modified. Please PM us if you would like a channel to be added to the feed. We will be working toward a cleaner feed update solution (and of course, disabling channels client-side).
 
 ---
 ## Client
