@@ -4,6 +4,8 @@
 Brought to you by 5andr0 and Ilses
 
 ---
+NOTE Aug. 2, 2016: It seems like the GUI frontend may not be clearing out old entries. If you wish to leave your bot running overnight, you may wish to use the CLI version in the meantime to avoid the possibility of a memory leak. We'll look into pushing a fix if this is the case.
+
 NOTE Aug. 2, 2016: We were contacted by Discord staff yesterday about traffic issues, and they worked with us to migrate the service over to a dedicated feed. Thus, it is important that everyone migrate to the latest release. As a further note, channel configuration is disabled for the moment -- please do not edit `discord_channels.json` as it is for channel name resolution only! (You can use it to change the displayed server/channel names locally, but I'm not sure why you'd want to..?)
 
 NOTE Aug. 2, 2016: If you see UNKNOWN_SOURCE, you are probably not on the latest version. These are Discord channels that have been added to the feed, but cannot have their names resolved without a client update. If you see them, don't worry -- it likely means a new release is on the horizon!
