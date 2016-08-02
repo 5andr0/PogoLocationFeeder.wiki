@@ -31,9 +31,6 @@ Here's a config example:
   "usePokeSnipers": true
 }
 ```
-
-If you are building from source, you will additionally need to copy the `PogoLocationFeeder/Config/server_config.json` file to the directory of the PogoLocationFeeder.exe executable.
-
 ---
 ## Client
 NecroBot's config.json file contains the following relevant options:
