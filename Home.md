@@ -4,6 +4,8 @@
 Brought to you by 5andr0 and Ilses
 
 ---
+NOTE Aug. 2, 2016: If you see UNKNOWN_SOURCE, you are probably not on the latest version. These are Discord channels that have been added to the feed, but cannot have their names resolved without a client update. If you see them, don't worry -- it likely means a new release is on the horizon!
+
 NOTE Aug. 2, 2016: Make sure you close any previous instances of PogoLocationFeeder. The program will automatically close (aka crash) if two servers try to claim the same port!
 
 NOTE Aug. 2, 2016: PogoLocationFeeder v0.1.2 is up! This release adds contains fixes for bugs that were causing the feeder to run slowly, along with support for a future feed GUI. Our logging system has also been improved -- thanks, @excuseme!
