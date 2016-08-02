@@ -71,3 +71,10 @@ A reasonable default list of NecroBot config.json sniper settings may be found a
 Discord: @Ilses#9123
 
 Make sure to report any issues you encounter on our [issue tracker](https://github.com/5andr0/PogoLocationFeeder/issues)!
+
+
+---
+
+We have been contacted by Discord regarding server load issues. They will be blocking old bot accounts, and new feed requests have been migrated to a centralized server to allow for better traffic control. We have begun opening up donations toward hosting a dedicated server, aimed at providing correct feed outputs for Pokémon moves, IVs, and expiration dates.
+
+[![paypal](https://www.paypalobjects.com/en_US/i/btn/btn_donateCC_LG.gif)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=D7PGHWZZUUKP8)
