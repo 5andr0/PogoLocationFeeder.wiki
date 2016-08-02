@@ -4,6 +4,9 @@
 Brought to you by 5andr0 and Ilses
 
 ---
+[Download latest release](https://github.com/5andr0/PogoLocationFeeder/releases/latest)
+
+---
 
 **UPDATE 2, 2016 9:24 PM (GMT):**
 
