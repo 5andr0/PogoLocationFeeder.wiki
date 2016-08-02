@@ -4,7 +4,9 @@
 Brought to you by 5andr0 and Ilses
 
 ---
-NOTE: By popular request, we have added a [servers page](https://github.com/5andr0/PogoLocationFeeder/wiki/Servers!) containing invites to various PokemonGo Discord servers dedicated to sniping!
+NOTE Aug. 2, 2016: Master seems to be broken at the moment, so please use the release version for the time being!
+
+NOTE Aug. 2, 2016: By popular request, we have added a [servers page](https://github.com/5andr0/PogoLocationFeeder/wiki/Servers!) containing invites to various PokemonGo Discord servers dedicated to sniping!
 
 NOTE Aug. 2, 2016: It seems like the GUI frontend may not be clearing out old entries. If you wish to leave your bot running overnight, you may wish to use the CLI version in the meantime to avoid the possibility of a memory leak. We'll look into pushing a fix if this is the case.
 
