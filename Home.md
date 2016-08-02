@@ -4,33 +4,62 @@
 Brought to you by 5andr0 and Ilses
 
 ---
-UPDATE 2, 2016 9:24 PM (GMT): Pokesnipers.com integration seems to be broken with their addition of Cloudflare DDoS protection. We'll look into fixing this soon, but for now you may wish to set `usePokeSnipers` to 'false'.
 
-FEED UPDATE Aug. 2, 2016 8:43 PM (GMT): We will be adding the "Pokemon Go" server's channels in the next release!
+**UPDATE 2, 2016 9:24 PM (GMT):**
 
-FEED UPDATE Aug. 2, 2016 7:53 PM (GMT): We will be adding the "PoGoHax" server's channels in the next release!
+Pokesnipers.com integration seems to be broken with their addition of Cloudflare DDoS protection. We'll look into fixing this soon, but for now you may wish to set `usePokeSnipers` to 'false'.
 
-NOTE Aug. 2, 2016: Master branch should be fixed, but we've noticed the .zip and .tar.gz source included in the last release was outdated. Sorry about that! In other news, we will be updating the feed to include "Pokémon Go Sniping/Botting" channels in the next release!
+**FEED UPDATE Aug. 2, 2016 8:43 PM (GMT):**
 
-NOTE Aug. 2, 2016: Master seems to be broken at the moment, so please use the release version for the time being!
+We will be adding the "Pokemon Go" server's channels in the next release!
 
-NOTE Aug. 2, 2016: By popular request, we have added a [servers page](https://github.com/5andr0/PogoLocationFeeder/wiki/Servers!) containing invites to various PokemonGo Discord servers dedicated to sniping!
+**FEED UPDATE Aug. 2, 2016 7:53 PM (GMT):**
 
-NOTE Aug. 2, 2016: It seems like the GUI frontend may not be clearing out old entries. If you wish to leave your bot running overnight, you may wish to use the CLI version in the meantime to avoid the possibility of a memory leak. We'll look into pushing a fix if this is the case.
+We will be adding the "PoGoHax" server's channels in the next release!
 
-NOTE Aug. 2, 2016: We were contacted by Discord staff yesterday about traffic issues, and they worked with us to migrate the service over to a dedicated feed. Thus, it is important that everyone migrate to the latest release. As a further note, channel configuration is disabled for the moment -- please do not edit `discord_channels.json` as it is for channel name resolution only! (You can use it to change the displayed server/channel names locally, but I'm not sure why you'd want to..?)
+**NOTE Aug. 2, 2016:**
 
-NOTE Aug. 2, 2016: If you see UNKNOWN_SOURCE, you are probably not on the latest version. These are Discord channels that have been added to the feed, but cannot have their names resolved without a client update. If you see them, don't worry -- it likely means a new release is on the horizon!
+Master branch should be fixed, but we've noticed the .zip and .tar.gz source included in the last release was outdated. Sorry about that! In other news, we will be updating the feed to include "Pokémon Go Sniping/Botting" channels in the next release!
 
-NOTE Aug. 2, 2016: Make sure you close any previous instances of PogoLocationFeeder. The program will automatically close (aka crash) if two servers try to claim the same port!
+**NOTE Aug. 2, 2016:**
 
-NOTE Aug. 2, 2016: PogoLocationFeeder v0.1.2 is up! This release adds contains fixes for bugs that were causing the feeder to run slowly, along with support for a future feed GUI. Our logging system has also been improved -- thanks, @excuseme!
+Master seems to be broken at the moment, so please use the release version for the time being!
 
-NOTE Aug. 2, 2016: The next release is taking a bit longer than expected, but it should still be up soon™!
+**NOTE Aug. 2, 2016:**
 
-NOTE Aug. 1, 2016: We will be releasing a new version shortly which adds Trackemon integration! Additionally, a GUI feed viewer is in the works -- keep your eyes peeled!
+popular request, we have added a [servers page](https://github.com/5andr0/PogoLocationFeeder/wiki/Servers!) containing invites to various PokemonGo Discord servers dedicated to sniping!
 
-NOTE Aug. 1, 2016: We have released an update that should address the Discord connection issues. Please update to the latest version!
+**NOTE Aug. 2, 2016:**
+
+It seems like the GUI frontend may not be clearing out old entries. If you wish to leave your bot running overnight, you may wish to use the CLI version in the meantime to avoid the possibility of a memory leak. We'll look into pushing a fix if this is the case.
+
+**NOTE Aug. 2, 2016:**
+
+We were contacted by Discord staff yesterday about traffic issues, and they worked with us to migrate the service over to a dedicated feed. Thus, it is important that everyone migrate to the latest release. As a further note, channel configuration is disabled for the moment -- please do not edit `discord_channels.json` as it is for channel name resolution only! (You can use it to change the displayed server/channel names locally, but I'm not sure why you'd want to..?)
+
+**NOTE Aug. 2, 2016:**
+
+If you see `UNKNOWN_SOURCE`, you are probably not on the latest version. These are Discord channels that have been added to the feed, but cannot have their names resolved without a client update. If you see them, don't worry -- it likely means a new release is on the horizon!
+
+**NOTE Aug. 2, 2016:**
+
+Make sure you close any previous instances of PogoLocationFeeder. The program will automatically close (aka crash) if two servers try to claim the same port!
+
+**NOTE Aug. 2, 2016:**
+
+PogoLocationFeeder v0.1.2 is up! This release adds contains fixes for bugs that were causing the feeder to run slowly, along with support for a future feed GUI. Our logging system has also been improved -- thanks, @excuseme!
+
+**NOTE Aug. 2, 2016:**
+
+The next release is taking a bit longer than expected, but it should still be up soon™!
+
+**NOTE Aug. 1, 2016:**
+
+We will be releasing a new version shortly which adds Trackemon integration! Additionally, a GUI feed viewer is in the works -- keep your eyes peeled!
+
+**NOTE Aug. 1, 2016:**
+
+We have released an update that should address the Discord connection issues. Please update to the latest version!
 
 ---
 # About
