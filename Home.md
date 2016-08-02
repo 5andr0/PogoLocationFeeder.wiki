@@ -32,7 +32,7 @@ This is a standalone server that will scrape messages containing Pokémon to sni
 
 NOTE: Client integration with NecroBot supported as of 4.0 release.
 
-PogoLocationFeeder (PogoLoco, PogoFeeder) is designed to interface with [NecroBot](https://github.com/NecronomiconCoding/NecroBot/wiki) (and recent forks thereof) to allow it to automatically snipe Pokémon posted to dedicated Discord sniper channels. We additionally support receiving data from pokesnipers.com and trackemon.com.
+PogoLocationFeeder (PogoLoco, PogoFeeder) is designed to interface with [NecroBot](https://github.com/NECROBOTIO/NecroBot/wiki) (and recent forks thereof) to allow it to automatically snipe Pokémon posted to dedicated Discord sniper channels. We additionally support receiving data from pokesnipers.com and trackemon.com.
 
 ---
 # How to Configure
