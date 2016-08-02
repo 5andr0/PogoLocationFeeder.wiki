@@ -4,6 +4,8 @@
 Brought to you by 5andr0 and Ilses
 
 ---
+NOTE Aug. 2, 2016: Master branch should be fixed, but we've noticed the .zip and .tar.gz source included in the last release was outdated. Sorry about that! In other news, we will be updating the feed to include "Pokémon Go Sniping/Botting" channels in the next release!
+
 NOTE Aug. 2, 2016: Master seems to be broken at the moment, so please use the release version for the time being!
 
 NOTE Aug. 2, 2016: By popular request, we have added a [servers page](https://github.com/5andr0/PogoLocationFeeder/wiki/Servers!) containing invites to various PokemonGo Discord servers dedicated to sniping!
