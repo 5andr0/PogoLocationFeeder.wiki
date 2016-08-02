@@ -4,6 +4,8 @@
 Brought to you by 5andr0 and Ilses
 
 ---
+NOTE Aug. 2, 2016: PogoLocationFeeder v0.1.2 is up! This release adds contains fixes for bugs that were causing the feeder to run slowly, along with support for a future feed GUI. Our logging system has also been improved -- thanks, @excuseme!
+
 NOTE Aug. 2, 2016: The next release is taking a bit longer than expected, but it should still be up soon™!
 
 NOTE Aug. 1, 2016: We will be releasing a new version shortly which adds Trackemon integration! Additionally, a GUI feed viewer is in the works -- keep your eyes peeled!
