@@ -4,6 +4,8 @@
 Brought to you by 5andr0 and Ilses
 
 ---
+UPDATE 2, 2016 9:24 PM (GMT): Pokesnipers.com integration seems to be broken with their addition of Cloudflare DDoS protection. We'll look into fixing this soon, but for now you may wish to set `usePokeSnipers` to 'false'.
+
 FEED UPDATE Aug. 2, 2016 8:43 PM (GMT): We will be adding the "Pokemon Go" server's channels in the next release!
 
 FEED UPDATE Aug. 2, 2016 7:53 PM (GMT): We will be adding the "PoGoHax" server's channels in the next release!
