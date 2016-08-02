@@ -4,7 +4,7 @@
 Brought to you by 5andr0 and Ilses
 
 ---
-NOTE Aug. 1, 2016: We are currently undergoing a massive update! Please stand by and make sure to update when the new version is available.
+NOTE Aug. 1, 2016: We have released an update that should address the Discord connection issues. Please update to the latest version!
 ---
 # About
 This is a standalone server that will scrape messages containing Pokémon to snipe from a Discord channel. It will parse those messages and broadcast them to connected clients as JSON objects. 
