@@ -16,7 +16,8 @@ Here's a config example:
 ```json
 {
   "Port": 16969,
-  "usePokeSnipers": true
+  "usePokeSnipers": true,
+  "useTrackemon": true
 }
 ```
 
