@@ -1,4 +1,5 @@
 PogoLocationFeeder is brought to you by 5andr0 and Ilses
+
 ![](https://dl.dropboxusercontent.com/s/myyeb0gckikaqi7/snipr.jpg?dl=0)
 
 PogoLocationFeeder (PogoLoco) is designed to interface with [NecroBot](https://github.com/NecronomiconCoding/NecroBot/wiki) (and recent forks thereof) to allow it to automatically snipe Pokémon posted to dedicated Discord sniper channels.
@@ -23,7 +24,7 @@ Here's a config example:
 
 You should only need to run a single server for all of your local bots.
 
-NOTE that the discord_channels.json file is for id -> name translation only, and cannot be modified. Please PM us if you would like a channel to be added to the feed. We will be working toward a cleaner update solution.
+NOTE that the discord_channels.json file is for **id --> name translation only**, and should not be modified. Please PM us if you would like a channel to be added to the feed. We will be working toward a cleaner update solution.
 
 ---
 ## Client
