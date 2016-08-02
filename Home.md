@@ -46,3 +46,4 @@ Make sure to report any issues you encounter on our [issue tracker](https://gith
 We have been contacted by Discord regarding server load issues. They will be blocking old bot accounts, and new feed requests have been migrated to a centralized server to allow for better traffic control. We are tentatively opening up donations toward hosting a dedicated server, aimed at providing correct feed outputs for Pokémon moves, IVs, and expiration dates.
 
 [![paypal](https://www.paypalobjects.com/en_US/i/btn/btn_donateCC_LG.gif)](https://www.paypal.com/en_US/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=QZCKGUUQ9RYPY)
+We also have a bitcoin wallet : 1FeedrtKBVrjWDZDfu9xYrPn7qz1uisbXn
