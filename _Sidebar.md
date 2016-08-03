@@ -1,6 +1,3 @@
-**TODO:**
-
-- Fix PokeSnipers integration
-- Add config option to ignore channels
-
 **Known bugs:**
+
+- Web integration is unstable because upstream hosts keep changing things around
