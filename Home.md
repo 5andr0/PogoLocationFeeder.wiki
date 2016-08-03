@@ -7,6 +7,12 @@ Brought to you by 5andr0 and Ilses
 [Download latest release](https://github.com/5andr0/PogoLocationFeeder/releases/latest)
 
 ---
+**NEWS Aug. 3, 7:05 PM (GMT)**
+
+By popular request, modifying discord_channels.json will allow you to ignore channels, starting next release! 
+
+If you would like to suggest new channels for the feed, please open an issue with the header [Channel Request] and an accompanying instant invite!
+
 **NEWS Aug. 3, 2016 4:34 PM (GMT)**
 
 We released v0.1.3 earlier today, which features integration with the new PokeSnipers2 API, GUI updates, automatic version checking, and more!
