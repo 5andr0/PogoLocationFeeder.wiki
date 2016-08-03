@@ -51,7 +51,7 @@ It seems like the GUI frontend may not be clearing out old entries. If you wish 
 
 **NOTE Aug. 2, 2016:**
 
-We were contacted by Discord staff yesterday about traffic issues, and they worked with us to migrate the service over to a dedicated feed. Thus, it is important that everyone migrate to the latest release. As a further note, channel configuration is disabled for the moment -- please do not edit `discord_channels.json` as it is for channel name resolution only! (You can use it to change the displayed server/channel names locally, but I'm not sure why you'd want to..?)
+We were contacted by Discord staff yesterday about traffic issues, and they worked with us to migrate the service over to a dedicated feed (pogo-feed.mmoex.com/messages). Thus, it is important that everyone migrate to the latest release. As a further note, channel configuration is disabled for the moment -- please do not edit `discord_channels.json` as it is for channel name resolution only! (You can use it to change the displayed server/channel names locally, but I'm not sure why you'd want to..?)
 
 **NOTE Aug. 2, 2016:**
 
