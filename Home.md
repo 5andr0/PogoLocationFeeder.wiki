@@ -7,6 +7,10 @@ Brought to you by 5andr0 and Ilses
 [Download latest release](https://github.com/5andr0/PogoLocationFeeder/releases/latest)
 
 ---
+**NEWS Aug. 4, 2016 4:34 PM (GMT)**
+
+v0.1.3 was released earlier today! This release features integration with the new PokeSnipers2 API, GUI updates, automatic version checking, and more!
+
 **NEWS Aug. 3, 2016 4:46 AM (GMT)**
 
 We will be pushing a new release through shortly -- if you see UNKNOWN_SOURCE showing up, it's time to update!
