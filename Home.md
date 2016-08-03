@@ -7,6 +7,9 @@ Brought to you by 5andr0 and Ilses
 [Download latest release](https://github.com/5andr0/PogoLocationFeeder/releases/latest)
 
 ---
+**NEWS Aug. 3, 2016 4:46 AM (GMT)**
+
+We will be pushing a new release through shortly -- if you see UNKNOWN_SOURCE showing up, it's time to update!
 
 **UPDATE 2, 2016 9:24 PM (GMT):**
 
