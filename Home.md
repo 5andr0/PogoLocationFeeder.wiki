@@ -1,7 +1,7 @@
 #Welcome to the PogoLocationFeeder wiki!
 ![](https://dl.dropboxusercontent.com/s/myyeb0gckikaqi7/snipr.jpg?dl=0)
 
-Brought to you by 5andr0 and Ilses
+Brought to you by 5andr0, Ilses, excuseme, and Tensei
 
 ---
 [Download latest release](https://github.com/5andr0/PogoLocationFeeder/releases/latest)
