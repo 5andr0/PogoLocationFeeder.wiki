@@ -1,4 +1,4 @@
-100 IV Club
+PokemonGO 100IV CLUB
 https://discord.gg/5zGpNY3
 
 PokéGO- RARE SPOT & Chat!
