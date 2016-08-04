@@ -8,7 +8,7 @@ Indicates a Pokemon name we were unable to parse.
 It's just some troll posting fake data to Discord -- just ignore it. We will be implementing a feed cleaner soon.
 
 # My NecroBot/MobBot is...
-Unless you're about to say "not connecting to the PogoLocationFeeder server", you should use your bot client's issue tracker instead! :P
+Unless you're about to say "not connecting to the PogoLocationFeeder server", this type of question is better geared toward your client's issue tracker.
 
 If you client isn't connecting, check your local firewall settings and ensure that it is configured to use the same port as the server.
 
