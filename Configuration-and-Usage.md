@@ -11,9 +11,9 @@ Building from source will always keep you up-to-date with the latest features an
 
 ---
 ## Server
-After building the project and running the executable for the first time, follow the on-screen instructions and fill out the config.json file.
+When you run the server for the first time, it will generate a Config\config.json file and close again (assuming there is not an existing config.json). You may then edit this file if you wish to use a custom port, or to enable/disable web sources. Once you are happy with your settings, run the server again.
 
-Here's a config example:
+Here's an example config:
 ```json
 {
   "Port": 16969,
@@ -22,9 +22,11 @@ Here's a config example:
 }
 ```
 
-You should only need to run a single server for all of your local bots.
+You should only need to run one server instance, which will accept connections from all of your bot clients.
 
-NOTE that the discord_channels.json file is for **id --> name translation only**, and should not be modified. Please PM us if you would like a channel to be added to the feed. We will be working toward a cleaner feed update solution (and of course, disabling channels client-side).
+The Config\discord_channels.json file is **id --> name translation**. You may not use it to add channels! As of the v0.1.4 release, removing channels from this file will cause them to be ignored by the server. 
+
+Please contact us if you would like a channel to be added to the feed. We will be working toward improving the quality of the feed in future updates.
 
 ---
 ## Client
