@@ -15,7 +15,7 @@ If you client isn't connecting, check your local firewall settings and ensure th
 # Feeder is not displaying any Pokemon?
 Check your firewall settings, and also check that you are able to access http://pogo-feed.mmoex.com/messages in a web browser. You can also try to access us through a proxy.
 
-We've had reports of connection issues on our issue tracker -- feel free to join in the discussion while we work to resolve this.
+We've had reports of connection issues on our issue tracker -- feel free to join in the discussion while we work to resolve this. Also see 5andr0's comment on [178](https://github.com/5andr0/PogoLocationFeeder/issues/178#)
 
 # Can you add support for site x?
 Feel free to open an issue with the header [Feature Request]
