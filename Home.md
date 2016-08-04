@@ -95,8 +95,8 @@ See our [configuration page](https://github.com/5andr0/PogoLocationFeeder/wiki/C
 ###Contact
 Discord: @Ilses#9123
 
-However, be sure to check the [FAQ](https://github.com/5andr0/PogoLocationFeeder/wiki/FAQ) regarding common issues!
-Feel free to report any other issues to [issue tracker](https://github.com/5andr0/PogoLocationFeeder/issues), but please check for duplicates, first!
+Be sure to check the [FAQ](https://github.com/5andr0/PogoLocationFeeder/wiki/FAQ) for questions and common issues!
+Otherwise, feel free to report bugs to our [issue tracker](https://github.com/5andr0/PogoLocationFeeder/issues), but please check for duplicates, first!
 
 
 ---
