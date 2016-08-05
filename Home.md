@@ -7,6 +7,10 @@ Brought to you by 5andr0, Ilses, excuseme, and Tensei
 [Download latest release](https://github.com/5andr0/PogoLocationFeeder/releases/latest)
 
 ---
+**RELEASE Aug. 5, 5:30 AM (GMT)**
+
+Release 0.1.4 is out! Details can be found on the releases page!
+
 **NEWS Aug. 3, 7:05 PM (GMT)**
 
 By popular request, modifying discord_channels.json will allow you to ignore channels, starting next release! 
