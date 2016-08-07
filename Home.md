@@ -9,7 +9,7 @@ Brought to you by 5andr0, Ilses, excuseme, and Tensei
 ---
 **UPDATE Aug. 7, 9:23 PM (GMT)**
 
-Hey everyone -- Discord staff were available to work with us and sort this out (even though it's Sunday...), so the Discord feed is up once more! Happy botting! 
+Hey everyone -- Discord staff were available to look at things on their end (even though it's Sunday...), so the feed is up once more! Happy botting! 
 
 **UPDATE Aug. 7, 3:30 PM (GMT)**
 
