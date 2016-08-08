@@ -17,8 +17,13 @@ Here's an example config:
 ```json
 {
   "Port": 16969,
-  "usePokeSnipers": true,
-  "useTrackemon": true
+  "UsePokeSnipers": false,
+  "UsePokezz": true,
+  "UsePokeSpawns": true,
+  "UsePokewatchers": true,
+  "PokeSnipers2Exe": "",
+  "RemoveAfter": 15,
+  "ShowLimit": 30
 }
 ```
 
