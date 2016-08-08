@@ -7,6 +7,10 @@ Brought to you by 5andr0, Ilses, excuseme, and Tensei
 [Download latest release](https://github.com/5andr0/PogoLocationFeeder/releases/latest)
 
 ---
+**UPDATE Aug. 8, 6:49 PM (GMT)**
+
+And we're up again!
+
 **UPDATE Aug. 8, 6:16 PM (GMT)**
 
 The Discord feed is down once more, but know that we're looking into it!
