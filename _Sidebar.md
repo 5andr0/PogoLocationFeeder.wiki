@@ -1,3 +1,3 @@
-**Known bugs:**
+**Links**
 
-- Web integration is unstable because upstream hosts keep changing things around
+[PogoLocationFeeder's public Discord server](https://discord.gg/msDVDHr)
