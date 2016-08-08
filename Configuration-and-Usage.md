@@ -24,9 +24,9 @@ Here's an example config:
 
 You should only need to run one server instance, which will accept connections from all of your bot clients.
 
-The Config\discord_channels.json file is **id --> name translation**. You may not use it to add channels! As of the v0.1.4 release, removing channels from this file will cause them to be ignored by the server. 
+The Config\discord_channels.json file is **id --> name translation**. You may not use it to add channels! As of the v0.1.4 release, removing channels from this file will cause them to be ignored by the server. You can use this to mute channels that frequently post fakes!
 
-Please contact us if you would like a channel to be added to the feed. We will be working toward improving the quality of the feed in future updates.
+Please open an issue request with [Server Request] in the header if you would like a channel or server to be added to the feed, and include a Discord instant invite link to that server. We will be working toward improving the quality of the feed in future updates.
 
 ---
 ## Client
