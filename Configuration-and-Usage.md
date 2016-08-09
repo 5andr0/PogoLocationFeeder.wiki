@@ -66,7 +66,7 @@ NecroBot's config.json file contains the following relevant options:
 
 ###Additional Information
 
-A reasonable default list of NecroBot config.json sniper settings may be found at: [Ilses' PokeSnipe List V1.3](http://pastebin.com/a8pqCiex)
+A reasonable default list of NecroBot config.json sniper settings may be found at: [Ilses' PokeSnipe List V1.3](http://pastebin.com/a8pqCiex) (note: this is probably outdated)
 
 You might wish to remove most (or all) of the locations unless feed data is insufficient.
 
