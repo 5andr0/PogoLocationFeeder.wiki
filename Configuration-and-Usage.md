@@ -75,4 +75,6 @@ You might wish to remove most (or all) of the locations unless feed data is insu
 ###Contact
 Discord: @Ilses#9123
 
+[PogoLocationFeeder's public Discord server](https://discord.gg/msDVDHr)
+
 Make sure to report any issues you encounter on our [issue tracker](https://github.com/5andr0/PogoLocationFeeder/issues)!
