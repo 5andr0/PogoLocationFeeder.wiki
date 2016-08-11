@@ -6,6 +6,8 @@ Brought to you by 5andr0, Ilses, excuseme, and Tensei
 ---
 [Download latest release](https://github.com/5andr0/PogoLocationFeeder/releases/latest)
 
+Join [Discord Severs](https://github.com/5andr0/PogoLocationFeeder/wiki/Servers)
+
 ---
 **UPDATE Aug. 8, 6:49 PM (GMT)**
 
