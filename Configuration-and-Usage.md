@@ -36,7 +36,10 @@ Please open an issue request with [Server Request] in the header if you would li
 ---
 ## Client
 
-Your client's wiki should contain a configurations guides that better explains client-side sniping settings. Here is a brief overview of common settings:
+Your client's wiki should contain a configurations guides that better explains client-side sniping settings. For instance: https://github.com/NECROBOTIO/NecroBot/wiki/Automatic-Locations-Sniping-Guide
+
+
+Here is a brief overview of common settings:
 
 NecroBot's config.json file contains the following relevant options:
 ```json
