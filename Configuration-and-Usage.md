@@ -38,7 +38,7 @@ The filter.json file controls which pokemon will be ignored and which will be fe
 ```json
 [
   "Snorlax",
-  "Dragonite".
+  "Dragonite",
   "<other pokemon you want fed to client program>"
 ]
 ```
