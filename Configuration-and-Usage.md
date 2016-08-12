@@ -11,23 +11,39 @@ Building from source will always keep you up-to-date with the latest features an
 
 ---
 ## Server
+
+You should only need to run one server instance, which will accept connections from all of your bot clients.
+
 When you run the server for the first time, it will generate a Config\config.json file and close again (assuming there is not an existing config.json). You may then edit this file if you wish to use a custom port, or to enable/disable web sources. Once you are happy with your settings, run the server again.
 
 Here's an example config:
 ```json
 {
   "Port": 16969,
-  "UsePokeSnipers": false,
+  "UsePokeSnipers": true,
   "UsePokezz": true,
-  "UsePokeSpawns": true,
   "UsePokewatchers": true,
   "PokeSnipers2Exe": "",
   "RemoveAfter": 15,
-  "ShowLimit": 30
+  "ShowLimit": 30,
+  "VerifyOnSkiplagged": true,
+  "UsePokemonGoIVClub": true,
+  "UseFilter": true,
+  "AppTheme": "Dark"
 }
 ```
 
-You should only need to run one server instance, which will accept connections from all of your bot clients.
+The filter.json file controls which pokemon will be ignored and which will be fed to the client. There is also a toggle that determines whether the filter should be used. E.g.:
+
+```json
+[
+  "Articuno",
+  "Zapdos",
+  "Moltres",
+  "Mewtwo",
+  "Mew"
+]
+```
 
 The Config\discord_channels.json file is **id --> name translation**. You may not use it to add channels! As of the v0.1.4 release, removing channels from this file will cause them to be ignored by the server. You can use this to mute channels that frequently post fakes!
 
