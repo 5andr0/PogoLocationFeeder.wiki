@@ -1,13 +1,15 @@
-#Servers
+#Official server
+(Release candidates will be posted here)
+- PokemonGO 100IV CLUB
+https://discord.gg/5zGpNY3
+
+#More Pokémon GO Servers
 
 - Necrobot.io
 https://discord.gg/VXKxNFr
 
 - PokeMobBot - a Pokémon Go Bot
 https://discord.gg/8msqsWV
-
-- PokemonGO 100IV CLUB
-https://discord.gg/5zGpNY3
 
 - PokéGO- RARE SPOT & Chat!
 https://discord.gg/Gsmut
