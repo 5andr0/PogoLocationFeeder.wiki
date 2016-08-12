@@ -9,7 +9,7 @@ Brought to you by 5andr0, Ilses, excuseme, and Tensei
 Join [Discord Severs](https://github.com/5andr0/PogoLocationFeeder/wiki/Servers)
 
 ---
-**NEWS Aug. 12, 8:30 PM (GMT)
+**NEWS Aug. 12, 8:30 PM (GMT)**
 
 Something's up on Niantic's end. Looks like more aggressive softbans & possibly actual band. I'll post an update when I have a better idea what's going on.
 
