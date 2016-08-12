@@ -9,13 +9,17 @@ Brought to you by 5andr0, Ilses, excuseme, and Tensei
 Join [Discord Severs](https://github.com/5andr0/PogoLocationFeeder/wiki/Servers)
 
 ---
-**RELEASE Aug. 8, 6:49 PM (GMT)**
+**NEWS Aug. 12, 8:30 PM (GMT)
+
+Something's up on Niantic's end. Looks like more aggressive softbans & possibly actual band. I'll post an update when I have a better idea what's going on.
+
+**RELEASE Aug. 11 (GMT)**
 
 Release v0.1.8 is live! I've fallen a bit behind on wiki updates (since I'm technically on travel), but the configuration page has now been updated to reflect the options available in the latest release. 
 
 (Additionally, our previous release included fixes for memory issues which would result in OOM crashes when the program was left open for a long time, but this wasn't listed in the release notes)
 
-UPDATE Aug. 8, 6:49 PM (GMT)**
+**UPDATE Aug. 8, 6:49 PM (GMT)**
 
 And we're up again!
 
