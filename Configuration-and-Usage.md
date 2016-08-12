@@ -37,11 +37,9 @@ The filter.json file controls which pokemon will be ignored and which will be fe
 
 ```json
 [
-  "Articuno",
-  "Zapdos",
-  "Moltres",
-  "Mewtwo",
-  "Mew"
+  "Snorlax",
+  "Dragonite".
+  "<other pokemon you want fed to client program>"
 ]
 ```
 
